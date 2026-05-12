@@ -1,0 +1,45 @@
+{
+  "configId": {
+    "id": "a78e1d63-0293-4003-9f13-5396a422ba7d"
+  },
+  "scanType": {
+    "type": 4,
+    "name": "Black Duck SCA",
+    "description": "Scans open source components for known vulnerabilities, and policy violations."
+  },
+  "blackDuckConfig": {
+    "installationLocation": {
+      "source": {
+        "type": 8
+      }
+    },
+    "additionalArguments": {
+      "source": {
+        "type": 8
+      }
+    },
+    "configFilePath": {
+      "source": {
+        "type": 8
+      }
+    },
+    "searchDepth": {
+      "source": {
+        "type": 8
+      }
+    }
+  },
+  "bridgeConfig": {},
+  "buildConfig": {},
+  "workingDirectory": {
+    "value": "C:\\TestCode\\CodesightDemo",
+    "source": {
+      "type": 8
+    }
+  },
+  "path": {
+    "source": {
+      "type": 8
+    }
+  }
+}

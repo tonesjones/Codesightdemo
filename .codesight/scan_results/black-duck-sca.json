@@ -1,0 +1,1008 @@
+{
+  "scanType": "black-duck-sca",
+  "timestamp": "2026-05-12T11:53:47.5724169-07:00",
+  "outputFormat": "application/vnd.blackducksoftware.scan-6+json",
+  "results": {
+    "totalCount": 4,
+    "items": [
+      {
+        "componentName": "tar",
+        "versionName": "6.2.1",
+        "componentIdentifier": "npmjs:tar/6.2.1",
+        "releaseDate": "2024-03-22T01:17:13.000Z",
+        "externalId": "tar/6.2.1",
+        "externalNamespace": "npmjs",
+        "packageUrl": null,
+        "originId": "",
+        "matchTypes": [
+          "FILE_DEPENDENCY_TRANSITIVE"
+        ],
+        "componentDescription": null,
+        "violatingPolicies": [
+          {
+            "policyName": "chuckaude-block-policy",
+            "description": "Block critical and high vulnerabilities with available exploits",
+            "policySeverity": "BLOCKER"
+          },
+          {
+            "policyName": "High and Critical Vulnerabilities",
+            "description": "",
+            "policySeverity": "CRITICAL"
+          }
+        ],
+        "componentViolatingPolicies": [],
+        "allVulnerabilities": [
+          {
+            "name": "BDSA-2026-1231",
+            "source": "BDSA",
+            "description": "node-tar is vulnerable to arbitrary file creation/overwrite due to path traversal from the improper sanitization of hardlink paths during extraction. An unauthenticated remote attacker could exploit this by supplying a crafted TAR archive, which could potentially bypass path traversal protections and create hardlinks to arbitrary files outside the extraction directory. Successful exploitation could allow for the overwriting of arbitrary files, unauthorized reading of sensitive files and credential stealing.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.1,
+            "violatingPolicies": null,
+            "publishedDate": "2026-01-28T15:38:36.674Z",
+            "vendorFixDate": "2026-01-27T00:00:00Z",
+            "solution": "Fixed in version [**7.5.7**](https://github.com/isaacs/node-tar/releases/tag/v7.5.7) by [this](https://github.com/isaacs/node-tar/commit/f4a7aa9bc3d717c987fdf1480ff7a64e87ffdb46) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22",
+              "CWE-59"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-1231",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-24842"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-3413",
+            "source": "BDSA",
+            "description": "node-tar is vulnerable to arbitrary file overwrite due to path traversal. This could allow an unauthenticated local attacker to overwrite files outside `cwd` during normal `tar.x()` extraction.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 8.8,
+            "violatingPolicies": null,
+            "publishedDate": "2026-03-05T14:34:45.147Z",
+            "vendorFixDate": "2026-03-04T00:00:00Z",
+            "solution": "Fixed in version [**7.5.10**](https://github.com/isaacs/node-tar/releases/tag/v7.5.10) by [this](https://github.com/isaacs/node-tar/commit/7bc755dd85e623c0279e08eb3784909e6d7e4b9f) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22",
+              "CWE-59"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-3413",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-29786"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-0692",
+            "source": "BDSA",
+            "description": "Node-Tar is vulnerable to path traversal due to insufficient link path sanitization in the 'unpack.ts' file when the `preservePaths` setting is set to false. A local attacker could exploit this issue by using a malicious TAR archive in order to overwrite the content of arbitrary files or achieve remote code execution (RCE) in CI/CD environments or automated pipelines, with the exception of NPM.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 8.3,
+            "violatingPolicies": null,
+            "publishedDate": "2026-01-19T11:37:25.989Z",
+            "vendorFixDate": "2026-01-16T00:00:00Z",
+            "solution": "Fixed in version [**7.5.3**](https://github.com/isaacs/node-tar/releases/tag/v7.5.3) by [this](https://github.com/isaacs/node-tar/commit/340eb285b6d986e91969a1170d7fe9b0face405e) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-0692",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-23745"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-0741",
+            "source": "BDSA",
+            "description": "Node-Tar is vulnerable to a race condition due to improper handling of unicode path collisions in the `path-reservations.ts` file. A remote unauthenticated attacker could exploit this issue by executing a symbolic link poisoning attack in order to overwrite the content of arbitrary files.\n\n**Note:** This vulnerability only effects platforms which contain case-insensitive or normalization-insensitive filesystems such as macOS APFS.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.1,
+            "violatingPolicies": null,
+            "publishedDate": "2026-01-20T11:22:55.451Z",
+            "vendorFixDate": "2026-01-19T00:00:00Z",
+            "solution": "Fixed in version [**7.5.4**](https://github.com/isaacs/node-tar/releases/tag/v7.5.4) by [this](https://github.com/isaacs/node-tar/commit/3b1abfae650056edfabcbe0a0df5954d390521e6) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "workaround": "The vendor has provided the following workaround [here](https://github.com/isaacs/node-tar/security/advisories/GHSA-r6q2-hw4h-h46w):\nUsers who cannot upgrade promptly, and who are programmatically using node-tar to extract arbitrary tarball data should filter out all `SymbolicLink` entries (as npm does) to defend against arbitrary file writes via this file system entry name collision issue.",
+            "cweIds": [
+              "CWE-173",
+              "CWE-362"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-0741",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-23950"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-3643",
+            "source": "BDSA",
+            "description": "Node-Tar is vulnerable to path traversal due to insufficient validation of drive-relative symbolic link targets during extraction. A local attacker could exploit this by using a maliciously crafted symbolic link in order to overwrite the content of arbitrary files which are outside of the intended extraction directory.",
+            "vulnSeverity": "MEDIUM",
+            "overallScore": 6.9,
+            "violatingPolicies": null,
+            "publishedDate": "2026-03-10T10:20:41.342Z",
+            "vendorFixDate": "2026-03-09T00:00:00Z",
+            "solution": "Fixed in version [**7.5.11**](https://github.com/isaacs/node-tar/releases/tag/v7.5.11) by [this](https://github.com/isaacs/node-tar/commit/f48b5fa3b7985ddab96dc0f2125a4ffc9911b6ad) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-3643",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-31802"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-2201",
+            "source": "BDSA",
+            "description": "Node-tar is vulnerable to path traversal due to insufficient validation of `linkpath` targets in the `unpack.ts` file. This could allow a local attacker to read the contents of files which are reachable by the process user or to overwrite the content of files outside of the extraction root.",
+            "vulnSeverity": "MEDIUM",
+            "overallScore": 6.9,
+            "violatingPolicies": null,
+            "publishedDate": "2026-02-18T14:26:59.091Z",
+            "vendorFixDate": "2026-02-13T00:00:00Z",
+            "solution": "Fixed in version [**7.5.8**](https://github.com/isaacs/node-tar/releases/tag/v7.5.8) by [this](https://github.com/isaacs/node-tar/commit/d18e4e1f846f4ddddc153b0f536a19c050e7499f) and [this](https://github.com/isaacs/node-tar/commit/2cb1120bcefe28d7ecc719b41441ade59c52e384) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-2201",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-26960"
+                }
+              ]
+            }
+          }
+        ],
+        "allLicenses": [
+          {
+            "name": "ISC License",
+            "licenseFamilyName": "PERMISSIVE",
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+              "links": []
+            }
+          }
+        ],
+        "licenses": {
+          "licenseDisplay": "ISC License",
+          "licenseType": null,
+          "license": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+          "spdxId": "ISC",
+          "licenses": [],
+          "ownership": "OPEN_SOURCE",
+          "licenseFamilyName": "PERMISSIVE"
+        },
+        "policyViolationVulnerabilities": [
+          {
+            "name": "BDSA-2026-0741",
+            "source": "BDSA",
+            "description": "Node-Tar is vulnerable to a race condition due to improper handling of unicode path collisions in the `path-reservations.ts` file. A remote unauthenticated attacker could exploit this issue by executing a symbolic link poisoning attack in order to overwrite the content of arbitrary files.\n\n**Note:** This vulnerability only effects platforms which contain case-insensitive or normalization-insensitive filesystems such as macOS APFS.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.1,
+            "violatingPolicies": [
+              {
+                "policyName": "chuckaude-block-policy",
+                "description": "Block critical and high vulnerabilities with available exploits",
+                "policySeverity": "BLOCKER"
+              },
+              {
+                "policyName": "High and Critical Vulnerabilities",
+                "description": "",
+                "policySeverity": "CRITICAL"
+              }
+            ],
+            "publishedDate": "2026-01-20T11:22:55.451Z",
+            "vendorFixDate": "2026-01-19T00:00:00Z",
+            "solution": "Fixed in version [**7.5.4**](https://github.com/isaacs/node-tar/releases/tag/v7.5.4) by [this](https://github.com/isaacs/node-tar/commit/3b1abfae650056edfabcbe0a0df5954d390521e6) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "workaround": "The vendor has provided the following workaround [here](https://github.com/isaacs/node-tar/security/advisories/GHSA-r6q2-hw4h-h46w):\nUsers who cannot upgrade promptly, and who are programmatically using node-tar to extract arbitrary tarball data should filter out all `SymbolicLink` entries (as npm does) to defend against arbitrary file writes via this file system entry name collision issue.",
+            "cweIds": [
+              "CWE-173",
+              "CWE-362"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-0741",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-23950"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-0692",
+            "source": "BDSA",
+            "description": "Node-Tar is vulnerable to path traversal due to insufficient link path sanitization in the 'unpack.ts' file when the `preservePaths` setting is set to false. A local attacker could exploit this issue by using a malicious TAR archive in order to overwrite the content of arbitrary files or achieve remote code execution (RCE) in CI/CD environments or automated pipelines, with the exception of NPM.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 8.3,
+            "violatingPolicies": [
+              {
+                "policyName": "chuckaude-block-policy",
+                "description": "Block critical and high vulnerabilities with available exploits",
+                "policySeverity": "BLOCKER"
+              },
+              {
+                "policyName": "High and Critical Vulnerabilities",
+                "description": "",
+                "policySeverity": "CRITICAL"
+              }
+            ],
+            "publishedDate": "2026-01-19T11:37:25.989Z",
+            "vendorFixDate": "2026-01-16T00:00:00Z",
+            "solution": "Fixed in version [**7.5.3**](https://github.com/isaacs/node-tar/releases/tag/v7.5.3) by [this](https://github.com/isaacs/node-tar/commit/340eb285b6d986e91969a1170d7fe9b0face405e) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-0692",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-23745"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-1231",
+            "source": "BDSA",
+            "description": "node-tar is vulnerable to arbitrary file creation/overwrite due to path traversal from the improper sanitization of hardlink paths during extraction. An unauthenticated remote attacker could exploit this by supplying a crafted TAR archive, which could potentially bypass path traversal protections and create hardlinks to arbitrary files outside the extraction directory. Successful exploitation could allow for the overwriting of arbitrary files, unauthorized reading of sensitive files and credential stealing.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.1,
+            "violatingPolicies": [
+              {
+                "policyName": "chuckaude-block-policy",
+                "description": "Block critical and high vulnerabilities with available exploits",
+                "policySeverity": "BLOCKER"
+              },
+              {
+                "policyName": "High and Critical Vulnerabilities",
+                "description": "",
+                "policySeverity": "CRITICAL"
+              }
+            ],
+            "publishedDate": "2026-01-28T15:38:36.674Z",
+            "vendorFixDate": "2026-01-27T00:00:00Z",
+            "solution": "Fixed in version [**7.5.7**](https://github.com/isaacs/node-tar/releases/tag/v7.5.7) by [this](https://github.com/isaacs/node-tar/commit/f4a7aa9bc3d717c987fdf1480ff7a64e87ffdb46) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22",
+              "CWE-59"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-1231",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-24842"
+                }
+              ]
+            }
+          },
+          {
+            "name": "BDSA-2026-3413",
+            "source": "BDSA",
+            "description": "node-tar is vulnerable to arbitrary file overwrite due to path traversal. This could allow an unauthenticated local attacker to overwrite files outside `cwd` during normal `tar.x()` extraction.",
+            "vulnSeverity": "HIGH",
+            "overallScore": 8.8,
+            "violatingPolicies": [
+              {
+                "policyName": "chuckaude-block-policy",
+                "description": "Block critical and high vulnerabilities with available exploits",
+                "policySeverity": "BLOCKER"
+              },
+              {
+                "policyName": "High and Critical Vulnerabilities",
+                "description": "",
+                "policySeverity": "CRITICAL"
+              }
+            ],
+            "publishedDate": "2026-03-05T14:34:45.147Z",
+            "vendorFixDate": "2026-03-04T00:00:00Z",
+            "solution": "Fixed in version [**7.5.10**](https://github.com/isaacs/node-tar/releases/tag/v7.5.10) by [this](https://github.com/isaacs/node-tar/commit/7bc755dd85e623c0279e08eb3784909e6d7e4b9f) commit.\n\nThe latest stable releases can be found [here](https://github.com/isaacs/node-tar/tags).",
+            "cweIds": [
+              "CWE-22",
+              "CWE-59"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-3413",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-29786"
+                }
+              ]
+            }
+          }
+        ],
+        "policyViolationLicenses": [],
+        "partiallyEvaluatedPolicies": [],
+        "nonEvaluatedPolicies": [],
+        "dependencyTrees": [
+          [
+            "codesight-demo-app/1.0.0/-npm",
+            "sqlite3/5.1.7",
+            "tar/6.2.1"
+          ]
+        ],
+        "shortTermUpgradeGuidance": {
+          "version": "",
+          "versionName": "",
+          "origin": "",
+          "externalId": "",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "longTermUpgradeGuidance": {
+          "version": "https://sca.field-test.blackduck.com/api/components/76fdd28b-3699-4874-8487-07334d337826/versions/c411189f-e232-4082-8848-6c631280d6a5",
+          "versionName": "7.5.15",
+          "origin": "https://sca.field-test.blackduck.com/api/components/76fdd28b-3699-4874-8487-07334d337826/versions/c411189f-e232-4082-8848-6c631280d6a5/origins/d33bc5d0-483a-43e2-8072-49e84c612a9d",
+          "externalId": "tar/7.5.15",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "transitiveUpgradeGuidance": [
+          {
+            "component": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302",
+            "componentName": "node-sqlite3",
+            "externalId": "sqlite3/5.1.7",
+            "versionName": "5.1.7",
+            "originExternalNamespace": "npmjs",
+            "originExternalId": "sqlite3/5.1.7",
+            "shortTermUpgradeGuidance": {
+              "version": "",
+              "versionName": "",
+              "origin": "",
+              "externalId": "",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "unscored": 0
+              }
+            },
+            "longTermUpgradeGuidance": {
+              "version": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b",
+              "versionName": "6.0.1",
+              "origin": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b/origins/bdb7a838-90a6-4ad9-b795-2cb72e3dfbc0",
+              "externalId": "sqlite3/6.0.1",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 8,
+                "medium": 8,
+                "low": 0,
+                "unscored": 3
+              }
+            }
+          }
+        ],
+        "_meta": {
+          "allow": [
+            "GET"
+          ],
+          "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09/full-result",
+          "links": [
+            {
+              "rel": "component",
+              "href": "https://sca.field-test.blackduck.com/api/components/76fdd28b-3699-4874-8487-07334d337826"
+            },
+            {
+              "rel": "version",
+              "href": "https://sca.field-test.blackduck.com/api/components/76fdd28b-3699-4874-8487-07334d337826/versions/3cf6254a-0a1c-4e43-8434-c12458418f59"
+            },
+            {
+              "rel": "origin",
+              "href": "https://sca.field-test.blackduck.com/api/components/76fdd28b-3699-4874-8487-07334d337826/versions/3cf6254a-0a1c-4e43-8434-c12458418f59/origins/0cb6f4e7-2e0d-4fd9-9edc-112f1cb0d7b7"
+            }
+          ]
+        }
+      },
+      {
+        "componentName": "node-semver ",
+        "versionName": "7.0.0",
+        "componentIdentifier": "npmjs:semver/7.0.0",
+        "releaseDate": "2019-12-14T19:36:54.748Z",
+        "externalId": "semver/7.0.0",
+        "externalNamespace": "npmjs",
+        "packageUrl": null,
+        "originId": "",
+        "matchTypes": [
+          "FILE_DEPENDENCY_TRANSITIVE"
+        ],
+        "componentDescription": null,
+        "violatingPolicies": [
+          {
+            "policyName": "chuckaude-block-policy",
+            "description": "Block critical and high vulnerabilities with available exploits",
+            "policySeverity": "BLOCKER"
+          },
+          {
+            "policyName": "High and Critical Vulnerabilities",
+            "description": "",
+            "policySeverity": "CRITICAL"
+          }
+        ],
+        "componentViolatingPolicies": [],
+        "allVulnerabilities": [
+          {
+            "name": "BDSA-2023-2207",
+            "source": "BDSA",
+            "description": "Node Semver is vulnerable due to improper handling of whitespaces. A remote unauthenticated attacker could exploit this vulnerability by providing a crafted input in order to cause a regular expression denial-of-service (ReDoS).",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.7,
+            "violatingPolicies": null,
+            "publishedDate": "2023-08-18T15:38:14.483Z",
+            "vendorFixDate": "2023-06-15T00:00:00Z",
+            "solution": "Fixed in:\n* [**7.5.2**](https://github.com/npm/node-semver/releases/tag/v7.5.2) by [this](https://github.com/npm/node-semver/commit/717534ee353682f3bcf33e60a8af4292626d4441) commit,\n* [**6.3.1**](https://github.com/npm/node-semver/releases/tag/v6.3.1) by [this](https://github.com/npm/node-semver/commit/928e56d21150da0413a3333a3148b20e741a920c) commit,\n* [**5.7.2**](https://github.com/npm/node-semver/releases/tag/v5.7.2) by [this](https://github.com/npm/node-semver/commit/2f8fd41487acf380194579ecb6f8b1bbfe116be0) commit.\n\nThe latest stable releases can be found [here](https://github.com/npm/node-semver/releases).",
+            "cweIds": [
+              "CWE-185"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2023-2207",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2022-25883"
+                }
+              ]
+            }
+          }
+        ],
+        "allLicenses": [
+          {
+            "name": "ISC License",
+            "licenseFamilyName": "PERMISSIVE",
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+              "links": []
+            }
+          }
+        ],
+        "licenses": {
+          "licenseDisplay": "ISC License",
+          "licenseType": null,
+          "license": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+          "spdxId": "ISC",
+          "licenses": [],
+          "ownership": "OPEN_SOURCE",
+          "licenseFamilyName": "PERMISSIVE"
+        },
+        "policyViolationVulnerabilities": [
+          {
+            "name": "BDSA-2023-2207",
+            "source": "BDSA",
+            "description": "Node Semver is vulnerable due to improper handling of whitespaces. A remote unauthenticated attacker could exploit this vulnerability by providing a crafted input in order to cause a regular expression denial-of-service (ReDoS).",
+            "vulnSeverity": "HIGH",
+            "overallScore": 7.7,
+            "violatingPolicies": [
+              {
+                "policyName": "chuckaude-block-policy",
+                "description": "Block critical and high vulnerabilities with available exploits",
+                "policySeverity": "BLOCKER"
+              },
+              {
+                "policyName": "High and Critical Vulnerabilities",
+                "description": "",
+                "policySeverity": "CRITICAL"
+              }
+            ],
+            "publishedDate": "2023-08-18T15:38:14.483Z",
+            "vendorFixDate": "2023-06-15T00:00:00Z",
+            "solution": "Fixed in:\n* [**7.5.2**](https://github.com/npm/node-semver/releases/tag/v7.5.2) by [this](https://github.com/npm/node-semver/commit/717534ee353682f3bcf33e60a8af4292626d4441) commit,\n* [**6.3.1**](https://github.com/npm/node-semver/releases/tag/v6.3.1) by [this](https://github.com/npm/node-semver/commit/928e56d21150da0413a3333a3148b20e741a920c) commit,\n* [**5.7.2**](https://github.com/npm/node-semver/releases/tag/v5.7.2) by [this](https://github.com/npm/node-semver/commit/2f8fd41487acf380194579ecb6f8b1bbfe116be0) commit.\n\nThe latest stable releases can be found [here](https://github.com/npm/node-semver/releases).",
+            "cweIds": [
+              "CWE-185"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2023-2207",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2022-25883"
+                }
+              ]
+            }
+          }
+        ],
+        "policyViolationLicenses": [],
+        "partiallyEvaluatedPolicies": [],
+        "nonEvaluatedPolicies": [],
+        "dependencyTrees": [
+          [
+            "codesight-demo-app/1.0.0/-npm",
+            "nodemon/2.0.22",
+            "simple-update-notifier/1.1.0",
+            "semver/7.0.0"
+          ]
+        ],
+        "shortTermUpgradeGuidance": {
+          "version": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/8faa9405-083b-44cc-8a2b-435e2b8fcb42",
+          "versionName": "7.7.4",
+          "origin": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/8faa9405-083b-44cc-8a2b-435e2b8fcb42/origins/1b50ccc2-3eb2-4625-9841-9b3e16d07fae",
+          "externalId": "semver/7.7.4",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "longTermUpgradeGuidance": {
+          "version": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/8faa9405-083b-44cc-8a2b-435e2b8fcb42",
+          "versionName": "7.7.4",
+          "origin": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/8faa9405-083b-44cc-8a2b-435e2b8fcb42/origins/1b50ccc2-3eb2-4625-9841-9b3e16d07fae",
+          "externalId": "semver/7.7.4",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "transitiveUpgradeGuidance": [
+          {
+            "component": "https://sca.field-test.blackduck.com/api/components/090dd898-b0eb-4ff6-ac02-37c3ddd5ed7d",
+            "componentName": "remy's nodemon",
+            "externalId": "nodemon/2.0.22",
+            "versionName": "2.0.22",
+            "originExternalNamespace": "npmjs",
+            "originExternalId": "nodemon/2.0.22",
+            "shortTermUpgradeGuidance": {
+              "version": "",
+              "versionName": "",
+              "origin": "",
+              "externalId": "",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "unscored": 0
+              }
+            },
+            "longTermUpgradeGuidance": {
+              "version": "https://sca.field-test.blackduck.com/api/components/090dd898-b0eb-4ff6-ac02-37c3ddd5ed7d/versions/6794704e-30b4-498f-92e6-0f5e8bd70696",
+              "versionName": "3.1.11",
+              "origin": "https://sca.field-test.blackduck.com/api/components/090dd898-b0eb-4ff6-ac02-37c3ddd5ed7d/versions/6794704e-30b4-498f-92e6-0f5e8bd70696/origins/e2c147f2-58d5-4a56-b455-2aa8504c0057",
+              "externalId": "nodemon/3.1.11",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "unscored": 0
+              }
+            }
+          }
+        ],
+        "_meta": {
+          "allow": [
+            "GET"
+          ],
+          "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09/full-result",
+          "links": [
+            {
+              "rel": "component",
+              "href": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840"
+            },
+            {
+              "rel": "version",
+              "href": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/05073378-5ce5-4392-8c90-3ec2cf542715"
+            },
+            {
+              "rel": "origin",
+              "href": "https://sca.field-test.blackduck.com/api/components/a40e1a18-88c2-41ff-bc9c-c323230d6840/versions/05073378-5ce5-4392-8c90-3ec2cf542715/origins/fe2d4a52-4e64-4d2d-82c5-0a3e0cf41664"
+            }
+          ]
+        }
+      },
+      {
+        "componentName": "@tootallnate/once",
+        "versionName": "1.1.2",
+        "componentIdentifier": "npmjs:@tootallnate/once/1.1.2",
+        "releaseDate": "2020-04-21T15:40:59.696Z",
+        "externalId": "@tootallnate/once/1.1.2",
+        "externalNamespace": "npmjs",
+        "packageUrl": null,
+        "originId": "",
+        "matchTypes": [
+          "FILE_DEPENDENCY_TRANSITIVE"
+        ],
+        "componentDescription": null,
+        "violatingPolicies": [],
+        "componentViolatingPolicies": [],
+        "allVulnerabilities": [
+          {
+            "name": "BDSA-2026-3663",
+            "source": "BDSA",
+            "description": "Once is vulnerable to incorrect control flow scoping due to a flaw in the promise resolving functionality when the `AbortSignal` option is used. This could allow a local attacker to trigger a denial-of-service (DoS) by causing the promise to remain in a pending state permanently.\n\n**Note:** The vendor has stated that a specific js implementation is required in order for it to be possible to trigger this issue.",
+            "vulnSeverity": "LOW",
+            "overallScore": 1.9,
+            "violatingPolicies": null,
+            "publishedDate": "2026-03-10T11:07:47.625Z",
+            "vendorFixDate": "2026-02-09T00:00:00Z",
+            "solution": "Fixed in version [**3.0.1**](https://github.com/TooTallNate/once/releases/tag/v3.0.1) by [this](https://github.com/TooTallNate/once/commit/b9f43cc5259bee2952d91ad3cdbd201a82df448a) commit.\n\nThe latest stable releases can be found [here](https://github.com/TooTallNate/once/releases).",
+            "workaround": "The reporter has provided the following workaround [here](https://github.com/TooTallNate/once/issues/8):\nUntil patched, consumers should avoid awaiting once() directly with an `AbortSignal`, or wrap it using `Promise.race()` with a Promise that explicitly rejects on abort.",
+            "cweIds": [
+              "CWE-705"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2026-3663",
+              "links": [
+                {
+                  "rel": "related-vulnerability",
+                  "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/CVE-2026-3449"
+                }
+              ]
+            }
+          }
+        ],
+        "allLicenses": [
+          {
+            "name": "MIT License",
+            "licenseFamilyName": "PERMISSIVE",
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/licenses/ad705c59-6893-4980-bdbf-0837f1823cc4",
+              "links": []
+            }
+          }
+        ],
+        "licenses": {
+          "licenseDisplay": "MIT License",
+          "licenseType": null,
+          "license": "https://sca.field-test.blackduck.com/api/licenses/ad705c59-6893-4980-bdbf-0837f1823cc4",
+          "spdxId": "MIT",
+          "licenses": [],
+          "ownership": "OPEN_SOURCE",
+          "licenseFamilyName": "PERMISSIVE"
+        },
+        "policyViolationVulnerabilities": [],
+        "policyViolationLicenses": [],
+        "partiallyEvaluatedPolicies": [],
+        "nonEvaluatedPolicies": [],
+        "dependencyTrees": [
+          [
+            "codesight-demo-app/1.0.0/-npm",
+            "sqlite3/5.1.7",
+            "node-gyp/8.4.1",
+            "make-fetch-happen/9.1.0",
+            "http-proxy-agent/4.0.1",
+            "@tootallnate/once/1.1.2"
+          ]
+        ],
+        "shortTermUpgradeGuidance": {
+          "version": "",
+          "versionName": "",
+          "origin": "",
+          "externalId": "",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "longTermUpgradeGuidance": {
+          "version": "https://sca.field-test.blackduck.com/api/components/e3e18e5b-8ddc-4dd4-8a1a-c209182dc787/versions/9d639c20-9a24-4959-959d-1f8d1568552c",
+          "versionName": "3.0.1",
+          "origin": "https://sca.field-test.blackduck.com/api/components/e3e18e5b-8ddc-4dd4-8a1a-c209182dc787/versions/9d639c20-9a24-4959-959d-1f8d1568552c/origins/e1fa1ce6-d1fb-4911-b595-7a2a16f5424c",
+          "externalId": "@tootallnate/once/3.0.1",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "transitiveUpgradeGuidance": [
+          {
+            "component": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302",
+            "componentName": "node-sqlite3",
+            "externalId": "sqlite3/5.1.7",
+            "versionName": "5.1.7",
+            "originExternalNamespace": "npmjs",
+            "originExternalId": "sqlite3/5.1.7",
+            "shortTermUpgradeGuidance": {
+              "version": "",
+              "versionName": "",
+              "origin": "",
+              "externalId": "",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "unscored": 0
+              }
+            },
+            "longTermUpgradeGuidance": {
+              "version": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b",
+              "versionName": "6.0.1",
+              "origin": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b/origins/bdb7a838-90a6-4ad9-b795-2cb72e3dfbc0",
+              "externalId": "sqlite3/6.0.1",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 8,
+                "medium": 8,
+                "low": 0,
+                "unscored": 3
+              }
+            }
+          }
+        ],
+        "_meta": {
+          "allow": [
+            "GET"
+          ],
+          "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09/full-result",
+          "links": [
+            {
+              "rel": "component",
+              "href": "https://sca.field-test.blackduck.com/api/components/e3e18e5b-8ddc-4dd4-8a1a-c209182dc787"
+            },
+            {
+              "rel": "version",
+              "href": "https://sca.field-test.blackduck.com/api/components/e3e18e5b-8ddc-4dd4-8a1a-c209182dc787/versions/e92080f7-44d0-4d7b-80b3-25d916f7a643"
+            },
+            {
+              "rel": "origin",
+              "href": "https://sca.field-test.blackduck.com/api/components/e3e18e5b-8ddc-4dd4-8a1a-c209182dc787/versions/e92080f7-44d0-4d7b-80b3-25d916f7a643/origins/64d20929-b5bf-47ab-a381-0b58802b2d96"
+            }
+          ]
+        }
+      },
+      {
+        "componentName": "inflight",
+        "versionName": "1.0.6",
+        "componentIdentifier": "npmjs:inflight/1.0.6",
+        "releaseDate": "2016-10-13T03:53:29.524Z",
+        "externalId": "inflight/1.0.6",
+        "externalNamespace": "npmjs",
+        "packageUrl": null,
+        "originId": "",
+        "matchTypes": [
+          "FILE_DEPENDENCY_TRANSITIVE"
+        ],
+        "componentDescription": null,
+        "violatingPolicies": [],
+        "componentViolatingPolicies": [],
+        "allVulnerabilities": [
+          {
+            "name": "BDSA-2017-4131",
+            "source": "BDSA",
+            "description": "A memory leak issue has been detected in Inflight. A local attacker could exploit this in order to cause a denial-of-service (DoS) condition via a crash of the node process or an application crash. \n\n**Note:** The Inflight project has not been updated for some time and may no longer be maintained.",
+            "vulnSeverity": "MEDIUM",
+            "overallScore": 5.5,
+            "violatingPolicies": null,
+            "publishedDate": "2024-01-30T17:26:44.199Z",
+            "solution": "",
+            "workaround": "Currently there is no official fix for this issue, however, some users have discussed potential workarounds in the [vulnerability thread](https://github.com/isaacs/inflight/issues/5):\n\nIt may be possible to define specific package overrides to force the use of packages that do not depend on Inflight. Such an approach depends on the availability of packages that have removed the Inflight dependency.",
+            "cweIds": [
+              "CWE-401"
+            ],
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/vulnerabilities/BDSA-2017-4131",
+              "links": []
+            }
+          }
+        ],
+        "allLicenses": [
+          {
+            "name": "ISC License",
+            "licenseFamilyName": "PERMISSIVE",
+            "_meta": {
+              "allow": [
+                "GET"
+              ],
+              "href": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+              "links": []
+            }
+          }
+        ],
+        "licenses": {
+          "licenseDisplay": "ISC License",
+          "licenseType": null,
+          "license": "https://sca.field-test.blackduck.com/api/licenses/14b0b50b-acd2-4fc8-ac65-3b15f9e58260",
+          "spdxId": "ISC",
+          "licenses": [],
+          "ownership": "OPEN_SOURCE",
+          "licenseFamilyName": "PERMISSIVE"
+        },
+        "policyViolationVulnerabilities": [],
+        "policyViolationLicenses": [],
+        "partiallyEvaluatedPolicies": [],
+        "nonEvaluatedPolicies": [],
+        "dependencyTrees": [
+          [
+            "codesight-demo-app/1.0.0/-npm",
+            "sqlite3/5.1.7",
+            "node-gyp/8.4.1",
+            "glob/7.2.3",
+            "inflight/1.0.6"
+          ]
+        ],
+        "shortTermUpgradeGuidance": {
+          "version": "",
+          "versionName": "",
+          "origin": "",
+          "externalId": "",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "longTermUpgradeGuidance": {
+          "version": "",
+          "versionName": "",
+          "origin": "",
+          "externalId": "",
+          "vulnerabilityRisk": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unscored": 0
+          }
+        },
+        "transitiveUpgradeGuidance": [
+          {
+            "component": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302",
+            "componentName": "node-sqlite3",
+            "externalId": "sqlite3/5.1.7",
+            "versionName": "5.1.7",
+            "originExternalNamespace": "npmjs",
+            "originExternalId": "sqlite3/5.1.7",
+            "shortTermUpgradeGuidance": {
+              "version": "",
+              "versionName": "",
+              "origin": "",
+              "externalId": "",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 0,
+                "medium": 0,
+                "low": 0,
+                "unscored": 0
+              }
+            },
+            "longTermUpgradeGuidance": {
+              "version": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b",
+              "versionName": "6.0.1",
+              "origin": "https://sca.field-test.blackduck.com/api/components/1203955f-9abf-480b-a6b1-479c76bd5302/versions/4d8b8e7d-8769-4f79-a583-c1a13c9ed84b/origins/bdb7a838-90a6-4ad9-b795-2cb72e3dfbc0",
+              "externalId": "sqlite3/6.0.1",
+              "vulnerabilityRisk": {
+                "critical": 0,
+                "high": 8,
+                "medium": 8,
+                "low": 0,
+                "unscored": 3
+              }
+            }
+          }
+        ],
+        "_meta": {
+          "allow": [
+            "GET"
+          ],
+          "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09/full-result",
+          "links": [
+            {
+              "rel": "component",
+              "href": "https://sca.field-test.blackduck.com/api/components/218fdc6e-6401-4a1a-b468-044c596c1553"
+            },
+            {
+              "rel": "version",
+              "href": "https://sca.field-test.blackduck.com/api/components/218fdc6e-6401-4a1a-b468-044c596c1553/versions/38fd1035-bad6-49d6-902a-0e440aab7999"
+            },
+            {
+              "rel": "origin",
+              "href": "https://sca.field-test.blackduck.com/api/components/218fdc6e-6401-4a1a-b468-044c596c1553/versions/38fd1035-bad6-49d6-902a-0e440aab7999/origins/917f5aec-970f-42d5-bf2a-9ef2d68884b9"
+            }
+          ]
+        }
+      }
+    ],
+    "appliedFilters": [],
+    "_meta": {
+      "allow": [
+        "GET"
+      ],
+      "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09/full-result",
+      "links": [
+        {
+          "rel": "developer-scan",
+          "href": "https://sca.field-test.blackduck.com/api/developer-scans/d1636e97-44c9-489d-963f-1f5232e89f09"
+        }
+      ]
+    }
+  }
+}

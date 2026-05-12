@@ -1,0 +1,19 @@
+{
+  "name": "codesight-demo-app",
+  "version": "1.0.0",
+  "description": "Black Duck Codesight demonstration project with security vulnerabilities and GPL2 dependencies",
+  "main": "javascript/server.js",
+  "scripts": {
+    "start": "node javascript/server.js",
+    "dev": "nodemon javascript/server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "sqlite3": "^5.0.0",
+    "body-parser": "^1.20.0",
+    "moment": "^2.29.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.15"
+  }
+}
